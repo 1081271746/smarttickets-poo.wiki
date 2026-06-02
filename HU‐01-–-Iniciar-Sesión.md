@@ -1,3 +1,4 @@
+HU-01 – Iniciar Sesión
 Actor
 
 Usuario
@@ -9,9 +10,9 @@ Como usuario, quiero iniciar sesión con mi correo y contraseña para acceder a 
 Flujo principal
 El usuario ingresa al módulo de inicio de sesión.
 Ingresa correo electrónico y contraseña.
-El sistema valida las credenciales.
-Si son correctas, permite el acceso al sistema.
-Si son incorrectas, muestra un mensaje de error.
+El sistema valida las credenciales ingresadas.
+Si son correctas, el usuario accede al sistema.
+Si son incorrectas, se muestra un mensaje de error.
 Criterios de aceptación
 El usuario debe ingresar correo y contraseña.
 El sistema valida las credenciales.

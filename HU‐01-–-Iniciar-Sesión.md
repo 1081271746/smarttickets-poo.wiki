@@ -1,23 +1,19 @@
-HU-01 – Iniciar Sesión
-Actor
+HU-01 Iniciar sesión
+Historia de Usuario
 
-Usuario
+Como usuario de SmartTickets,
+quiero iniciar sesión con mi correo y contraseña,
+para acceder a las funcionalidades del sistema y realizar compras de entradas.
 
 Descripción
 
-Como usuario, quiero iniciar sesión con mi correo y contraseña para acceder a las funcionalidades del sistema SmartTickets y gestionar la compra de entradas de eventos disponibles.
+El sistema permitirá al usuario autenticarse mediante correo electrónico y contraseña para acceder al catálogo de eventos, compra de entradas y consulta de pagos realizados.
 
-Flujo principal
-El usuario ingresa al módulo de inicio de sesión.
-Ingresa correo electrónico y contraseña.
-El sistema valida las credenciales ingresadas.
-Si son correctas, el usuario accede al sistema.
-Si son incorrectas, se muestra un mensaje de error.
 Criterios de aceptación
 El usuario debe ingresar correo y contraseña.
-El sistema valida las credenciales.
-Si son correctas, se permite el acceso.
-Si son incorrectas, se muestra un mensaje de error.
+El sistema debe validar las credenciales ingresadas.
+Si las credenciales son correctas, el usuario podrá acceder al sistema.
+Si las credenciales son incorrectas, el sistema mostrará un mensaje de error.
 Prioridad
 
 Alta
